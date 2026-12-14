@@ -1,0 +1,16 @@
+[project]
+name = "solsystem-simulasjon"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "requests>=2.32.5",
+]
+
+[project.scripts]
+solsystem-simulasjon = "solsystem_simulasjon:main"
+
+[build-system]
+requires = ["uv_build>=0.12.6,<0.13.0"]
+build-backend = "uv_build"
